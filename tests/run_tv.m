@@ -1,5 +1,5 @@
 %% run_tv.m - 90 s torque-vectoring run: metrics and reference-vs-actual plots
-% Needs in this folder: Values.m, delta.csv, Motor data.csv, and the model.
+
 clear; clc; close all;
 
 %% Settings
