@@ -1,6 +1,6 @@
 %% run_swd.m - sine-with-dwell test, TV off vs TV on, neutral reference
 % - road-wheel angle is commanded, not handwheel angle
-% THIS IS THE TEST SET. Do not change gains or limits after seeing its results.
+
 
 clear; clc; close all;
 
