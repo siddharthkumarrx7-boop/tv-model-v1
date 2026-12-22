@@ -1,5 +1,6 @@
 function A_rw = compute_A(t, delta_deg, ay) %#ok<INUSL>
 
+% Keep it in the same folder as run_sis.m
 % Road-wheel angle [deg] for 0.3 g from one slowly-increasing-steer run.
 % Fit |ay| vs |delta| over 0.1-0.2 g and extrapolate to 0.3 g (check against S7.6.1).
 % Run left and right ramps, then average the two absolute values.
