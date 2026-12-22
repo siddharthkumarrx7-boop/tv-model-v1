@@ -1,0 +1,26 @@
+Check,Value,Target,Pass
+Ku_est left,2.63448360754365e-05,report,NaN
+Ku error % left,-91.0277355171571,report,NaN
+slope d(delta)/d(ay) err left,-0.0759834933576825,report,NaN
+A_rw deg (0.3 g) left,0.5577375700876,report,NaN
+Fz sum error left,3.70843915095995e-16,< 0.005,1
+Fz(t=0) vs static left,0,< 0.01,1
+max |Vx-V0| fit window left,0.0588250016430258,< 0.1,1
+max |Vx-V0| to 0.5 g left,0.0602089743264997,report,NaN
+max |Vx-V0| whole ramp left,3.97021170201286,report,NaN
+max |T_fl-T_fr| Nm left,13.0983948439666,report,NaN
+sum Fy vs m*ay left,6.66579779797681e-06,< 0.05,1
+solver conv. (r) left,0.000186205142501261,< 0.01,1
+Ku_est right,2.63448360754005e-05,report,NaN
+Ku error % right,-91.0277355171694,report,NaN
+slope d(delta)/d(ay) err right,-0.0759834933576941,report,NaN
+A_rw deg (0.3 g) right,0.557737570087586,report,NaN
+Fz sum error right,3.70843915095995e-16,< 0.005,1
+Fz(t=0) vs static right,0,< 0.01,1
+max |Vx-V0| fit window right,0.0588250016432532,< 0.1,1
+max |Vx-V0| to 0.5 g right,0.0602089743267307,report,NaN
+max |Vx-V0| whole ramp right,3.97021170201276,report,NaN
+max |T_fl-T_fr| Nm right,13.098394843965,report,NaN
+sum Fy vs m*ay right,6.66579779861825e-06,< 0.05,1
+solver conv. (r) right,0.000186205142504609,< 0.01,1
+left/right symmetry (r),7.13825264173133e-15,< 0.02,1
