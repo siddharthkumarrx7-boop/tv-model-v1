@@ -1,3 +1,5 @@
+% Keep it in the same folder with run_sis.m, run_cs.m, run_swd.m, and run_tv.m
+
 %% Environment 
 g = 9.81; % Gravitational Acceleration [m/s^2]
 Pabs = 101325; % Ambient Air Pressure [Pa]
