@@ -1,0 +1,17 @@
+steer_deg,check,value,result
+1.5,"Wheel-load sum",1.85421957547998e-14,PASS
+1.5,"TV off: no torque split",0,PASS
+1.5,"Same speed, on vs off",0.100005965853846,PASS
+1.5,"Below 1.1 g",0.81034989199869,PASS
+1.5,"Yaw-rate error, TV on",1.51143266771252,PASS
+1.5,"Error at least halved",0.135880214378882,PASS
+1.5,"Overshoot, TV on",-0.412761087727254,PASS
+1.5,"Path no worse than TV off",-2.34078012672286,PASS
+3,"Wheel-load sum",1.85421957547998e-14,PASS
+3,"TV off: no torque split",0,PASS
+3,"Same speed, on vs off",0.0293832239984972,PASS
+3,"Below 1.1 g",0.907959157126426,PASS
+3,"Yaw-rate error, TV on",1.64245858626248,PASS
+3,"Error at least halved",0.216206657422672,PASS
+3,"Overshoot, TV on",-0.334399495271331,PASS
+3,"Path no worse than TV off",-1.1912301038378,PASS
