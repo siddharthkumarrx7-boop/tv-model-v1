@@ -12,7 +12,6 @@ Requirements
 - Python 3
 
 Repository Layout
-- setup_paths.m           : Adds model/ and data/inputs/ to the MATLAB path
 - model/TV_Model.slx      : Executable source-of-truth Simulink model
 - model/Values.m          : Centralized vehicle, motor, supervisor, and Pacejka data
 - blocks/                 : Readable .m mirrors of MATLAB Function blocks
